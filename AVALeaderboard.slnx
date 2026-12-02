@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AVALeaderboard/AVALeaderboard.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AVALeaderboard.Tests/AVALeaderboard.Tests.csproj" />
+  </Folder>
+</Solution>
